@@ -1,0 +1,8 @@
+name: ShulkerBridge
+main: tr.rubynetwork.shulker.ShulkerBridge
+version: 1.0.0
+author: RubyNetwork
+commands:
+  shulker:
+    description: Shulker kategori menusu
+    aliases: [shulkerlar]
